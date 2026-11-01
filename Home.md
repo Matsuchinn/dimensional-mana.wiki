@@ -81,14 +81,14 @@
 | --- | --- |
 | Minecraft | 1.21.1 |
 | 加载器 | NeoForge 21.1 及以上 |
-| 必需前置 | **Curios 9.2.2+**（戒指、护符、背饰等饰品栏位）、**GeckoLib 4.7+**（剑士动画） |
-| 可选前置 | JEI 19.21+（查配方） |
+| 必需前置 | **Curios 9.5.1+**、**GeckoLib 4.9.3+** |
+| 可选前置 | JEI 19.64+（查配方） |
 | 存档兼容 | 单人、多人服务器都行；旧存档直接替换 jar |
 
 **安装步骤**
 
 1. 用 NeoForge 官方安装器给 1.21.1 装好 NeoForge 21.1。
-2. 把 **Curios**、**GeckoLib**、本模组的 `dimensional_mana-1.2.0-r265.jar` 一起放进 `.minecraft/mods`。
+2. 把 **Curios**、**GeckoLib**、本模组的 `dimensional_mana-1.3.2.jar` 一起放进 `.minecraft/mods`。
 3. 启动游戏，主菜单左下角能看到 NeoForge 就说明装好了。
 
 > **不要**同时放多个旧版本的本模组 jar，会冲突。旧存档可以直接替换继续玩。
